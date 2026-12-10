@@ -1,0 +1,14 @@
+{
+  "$schema": "./../../docs/info/schemas/config/v1.schema.json",
+  "schema_version": 1,
+  "id": "jdefense",
+  "name": "jDefense",
+  "launcher": "jDefense.sh",
+  "launch": {
+    "type": "native",
+    "binary": "jdefense.mipsel"
+  },
+  "required_file_sets": [],
+  "setup_guide": "docs/setup/jdefense.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/jdefense.md"
+}

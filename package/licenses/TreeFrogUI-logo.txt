@@ -1,0 +1,17 @@
+The TreeFrogUI logo in skins/treefrog/loadScreen.png
+====================================================
+
+The Treefrog skin is a tribute to TreeFrogUI, and its title picture, skins/treefrog/loadScreen.png, shows the
+TreeFrogUI logo (the pixel frog and the "treefrogui" wordmark). The logo comes from the upstream FrogUI /
+TreeFrogUI project (https://github.com/tzubertowski/frogui and https://github.com/tzubertowski/TreeFrogUI),
+where it is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence
+(https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+The picture puts the logo, scaled, on a new background with new lettering, so it is an adaptation of the
+logo, and that one picture as a whole is CC BY-NC-SA 4.0: attribution (above), non-commercial use only,
+and the same licence for the picture if you share it. It is NOT covered by this port's GPL-2.0. Everything
+else in the Treefrog skin (the frogs, the flies, the road, the other pictures) is GPL-2.0 like the rest of
+the port and does not use the logo.
+
+If the TreeFrogUI authors would rather it were not used this way, delete skins/treefrog/loadScreen.png;
+the game then shows the skin without a title picture.

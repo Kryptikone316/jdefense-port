@@ -1,0 +1,36 @@
+jDefense for the Data Frog SF3500 - credits and licences
+=======================================================
+
+Game
+  jDefense 0.3 Beta - (c) 2007 Aaron Fan (programming) and Kurt Nelson (graphics). GNU General Public
+  License version 2, text in COPYING-GPL-2.txt. https://sourceforge.net/projects/jdefense/
+  The maps default, LargeMap and SplitsAndManyEnds, the skins "space" and "classic" and game.config are
+  the original's files, unchanged. The rules and every number come from them. The path graph the
+  enemies walk (pathgraph.c) is a C port of the original's GameFrame.parseMap / findPath and PathNode
+  and gives the same routes and the same citizen count on the original maps.
+
+SF3500 version
+  (c) 2026 AthruZ (Kryptikone316), GNU GPL version 2: the native C and SDL2 front end (menus, cursor
+  play, pause, game speed, high scores), the eight maps, and the eight skins Medieval, Treefrog, Arcade,
+  Salt & Savanna, Nuts & Feathers, Double-Wide, Bedtime and Dust Bunnies. The maps and skins are made by
+  scripts (tools/ in the source) and are original drawings; every character in them was invented for this
+  port. The display and pad glue is derived from TreeFrogUI's
+  pico286 SF3000 patch.
+  Source: https://github.com/Kryptikone316/jdefense-port
+
+TreeFrogUI logo
+  The title picture of the Treefrog skin (skins/treefrog/loadScreen.png) includes the TreeFrogUI logo (pixel
+  frog and wordmark), taken from the upstream FrogUI / TreeFrogUI project and licensed there under
+  CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Because the picture is an adaptation
+  that includes the logo, that one picture as a whole is CC BY-NC-SA 4.0, not GPL; it is used as a tribute. See
+  TreeFrogUI-logo.txt. Delete skins/treefrog/loadScreen.png to drop it (the skin falls back to a plain title).
+
+Fonts
+  DejaVu Sans and DejaVu Sans Bold (shipped as fonts/*.ttf) and DejaVu Serif Bold (rasterised into the
+  Medieval skin's title picture): Bitstream / Tavmjong Bah, text in DejaVu-fonts-LICENSE.txt.
+
+Libraries
+  SDL2, SDL2_image and SDL2_ttf (zlib licence) are provided by the device and are not bundled.
+
+Box art
+  Supplied by the port author and used only to identify the game.
